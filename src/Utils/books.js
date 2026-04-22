@@ -1,0 +1,77 @@
+// books.js
+const books = [
+  {
+    id: 1,
+    title: "Trading Alchemist",
+    author: "Rizki Aditama",
+    year: 2025,
+    description: "A Smart & Proven Way to Master the Market",
+    image: "https://picsum.photos/200?1",
+  },
+  {
+    id: 2,
+    title: "The Alchemist",
+    author: "Paulo Coelho",
+    year: 1988,
+    description: "Novel inspiratif tentang perjalanan seorang gembala muda yang mencari makna hidup dan takdirnya.",
+    image: "https://picsum.photos/200?2",
+  },
+  {
+    id: 3,
+    title: "Rich Dad Poor Dad",
+    author: "Robert T.Kitoshi",
+    year: 1997,
+    description: "Buku edukasi finansial yang membandingkan pola pikir orang kaya dan orang miskin dalam mengelola uang.",
+    image: "https://picsum.photos/200?3",
+  },
+  {
+    id: 4,
+    title: "Think and Grow Rich",
+    author: "Napoleon Hill",
+    year: 1937,
+    description: "Buku klasik tentang mindset sukses dan prinsip-prinsip mencapai kekayaan melalui pemikiran positif dan tujuan jelas.",
+    image: "https://picsum.photos/200?4",
+  },
+  {
+    id: 5,
+    title: "The 7 Habits of Highly Effective People",
+    author: "Stephen R.Cophey",
+    year: 1989,
+    description: "Panduan pengembangan diri yang membahas kebiasaan penting untuk menjadi pribadi yang efektif.",
+    image: "https://picsum.photos/200?5",
+  },
+  {
+    id: 6,
+    title: "Deep Work",
+    author: "Cal Newpork",
+    year: 2016,
+    description: "Buku tentang fokus mendalam tanpa gangguan untuk menghasilkan pekerjaan berkualitas tinggi.",
+    image: "https://picsum.photos/200?6",
+  },
+  {
+    id: 7,
+    title: "The Psychology of Money",
+    author: "Morgan Housel",
+    year: 2020,
+    description: "Menjelaskan bagaimana perilaku manusia memengaruhi keputusan keuangan lebih dari sekadar pengetahuan teknis.",
+    image: "https://picsum.photos/200?7",
+  },
+  {
+    id: 8,
+    title: "Zero to One",
+    author: "Peter Thiel",
+    year: 2014,
+    description: "On the importance of creating something new and unique.",
+    image: "https://picsum.photos/200?8",
+  },
+  {
+    id: 9,
+    title: "The Lean Startup",
+    author: "Eric Ries",
+    year: 2011,
+    description: "How today's entrepreneurs use continuous innovation to create radically successful businesses.",
+    image: "https://picsum.photos/200?9",
+  },
+];
+
+export default books;
